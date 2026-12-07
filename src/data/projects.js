@@ -8,7 +8,7 @@
 // - image:   public/screenshots/ 에 넣은 스크린샷 파일 이름 (예: 'w04-calculator.png')
 
 export const profile = {
-  name: 'ilyshm',      // '최현민'
+  name: '최현민(ilyshm)',      // '최현민'
   intro: '사이버보안을 공부하며 안전한 웹을 만드는 학생입니다.',
   github: 'https://github.com/ilyshm',
 }
